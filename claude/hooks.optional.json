@@ -1,0 +1,8 @@
+[
+  { "event": "Notification",      "requires": "__HOME__/.local/bin/conveyor", "command": "__HOME__/.local/bin/conveyor hook Notification" },
+  { "event": "PermissionRequest", "requires": "__HOME__/.local/bin/conveyor", "command": "__HOME__/.local/bin/conveyor hook PermissionRequest" },
+  { "event": "SessionStart",      "requires": "__HOME__/.local/bin/conveyor", "command": "__HOME__/.local/bin/conveyor hook SessionStart" },
+  { "event": "UserPromptSubmit",  "requires": "__HOME__/.local/bin/conveyor", "command": "__HOME__/.local/bin/conveyor hook UserPromptSubmit" },
+  { "event": "Stop",              "requires": "__HOME__/.local/bin/conveyor", "command": "__HOME__/.local/bin/conveyor hook Stop" },
+  { "event": "SessionEnd",        "requires": "__HOME__/.local/bin/conveyor", "command": "__HOME__/.local/bin/conveyor hook SessionEnd" }
+]

@@ -5,7 +5,7 @@ precedence where they conflict.
 
 ## Memory
 
-Memory here is **cc-memory** (`~/Documents/personal/cc-memory`), per **workspace**
+Memory here is **cc-memory** (`~/.local/share/cc-memory`), per **workspace**
 (a set of directories → one vault). Outside a registered workspace there is none.
 - **Knowledge base (KB)** — durable, feature-level facts as atomic markdown notes
   in the workspace vault. Source of truth for how features/projects work.
