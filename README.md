@@ -22,7 +22,7 @@ settings or hooks. No secrets.
 curl -fsSL https://raw.githubusercontent.com/pavlo-petrychenko/claude-config/main/install.sh | bash
 ```
 
-The script clones the repo to `~/.local/share/claude-config` (override with `CLAUDE_CONFIG_DIR`) and runs from there.
+The script clones the repo to `~/.local/share/claude-config` (override with `CLAUDE_CONFIG_REPO_DIR`) and runs from there.
 It needs `git` and `jq`. Run it again to update in place.
 
 | Flag | Meaning |

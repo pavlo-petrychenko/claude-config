@@ -8,7 +8,7 @@ set -euo pipefail
 
 REPO_NAME="claude-config"
 REPO_URL="${CLAUDE_CONFIG_REPO_URL:-https://github.com/pavlo-petrychenko/claude-config.git}"
-STATE_DIR="${CLAUDE_CONFIG_DIR:-$HOME/.local/share/claude-config}"
+STATE_DIR="${CLAUDE_CONFIG_REPO_DIR:-$HOME/.local/share/claude-config}"
 MARK="# claude-config"          # suffix that marks hook commands owned by this repo
 TS="$(date +%Y%m%d-%H%M%S)"
 
